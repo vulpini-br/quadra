@@ -10,7 +10,7 @@ param(
 $ErrorActionPreference = "Stop"
 
 $id = "Vulpini.Quadra"
-$schema = "1.10.0"  # understood by every winget from 1.10 on (the GitHub runner has 1.11)
+$schema = "1.28.0"  # the oldest schema microsoft/winget-pkgs accepts for new submissions (a moderator asked, Dec 2026)
 $repo = "https://github.com/vulpini-br/quadra"
 $tag = "windows-v$Version"
 $folder = Join-Path $Out "manifests" "v" "Vulpini" "Quadra" $Version
