@@ -72,6 +72,8 @@ ManifestType: installer
 ManifestVersion: $schema
 "@
 
+# winget policy 1.5.1 asks for PrivacyUrl: Quadra reads the titles and positions of the windows it moves (and the Mac
+# version keeps them in its workspaces). The Portuguese locale links to the Portuguese section of the same policy.
 Write-Manifest "$id.locale.en-US.yaml" "defaultLocale" @"
 PackageIdentifier: $id
 PackageVersion: $Version
@@ -79,6 +81,7 @@ PackageLocale: en-US
 Publisher: Vulpini
 PublisherUrl: https://github.com/vulpini-br
 PublisherSupportUrl: $repo/issues
+PrivacyUrl: $repo/blob/main/PRIVACY.md
 Author: Vulpini Contabilidade Ltda
 PackageName: Quadra
 PackageUrl: $repo/tree/main/Windows
@@ -113,6 +116,7 @@ PackageLocale: pt-BR
 Publisher: Vulpini
 PublisherUrl: https://github.com/vulpini-br
 PublisherSupportUrl: $repo/issues
+PrivacyUrl: $repo/blob/main/PRIVACY.md#pol%C3%ADtica-de-privacidade
 Author: Vulpini Contabilidade Ltda
 PackageName: Quadra
 PackageUrl: $repo/blob/main/Windows/README.pt-BR.md
