@@ -21,8 +21,6 @@ let buttons = [
     Button(file: "download-mac-pt-BR", title: "Baixar para Mac", subtitle: "macOS 14 ou mais novo · grátis"),
     Button(file: "download-windows", title: "Download for Windows", subtitle: "Windows 10 and 11 · free"),
     Button(file: "download-windows-pt-BR", title: "Baixar para Windows", subtitle: "Windows 10 e 11 · grátis"),
-    Button(file: "download-app-store", title: "Mac App Store", subtitle: "free · updates automatically"),
-    Button(file: "download-app-store-pt-BR", title: "Mac App Store", subtitle: "grátis · atualiza sozinho"),
 ]
 
 let titleFont = NSFont.systemFont(ofSize: 19, weight: .bold)

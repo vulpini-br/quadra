@@ -12,7 +12,7 @@
 <p align="center">
   <a href="https://github.com/vulpini-br/quadra/releases/latest/download/Quadra.zip"><img src="docs/images/download-mac-pt-BR.png" width="300" alt="Baixar o Quadra para Mac"></a>
   &nbsp;
-  <a href="https://apps.apple.com/br/app/id6836876160"><img src="docs/images/download-app-store-pt-BR.png" width="300" alt="Baixar o Quadra na Mac App Store"></a>
+  <a href="https://apps.apple.com/br/app/id6836876160"><img src="docs/images/mac-app-store-badge-pt-BR.svg" height="57" alt="Baixar na Mac App Store"></a>
   &nbsp;
   <a href="https://github.com/vulpini-br/quadra/releases/download/windows-v1.3.0/Quadra-x64.exe"><img src="docs/images/download-windows-pt-BR.png" width="300" alt="Baixar o Quadra para Windows"></a>
   <br>
