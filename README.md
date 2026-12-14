@@ -12,6 +12,8 @@
 <p align="center">
   <a href="https://github.com/vulpini-br/quadra/releases/latest/download/Quadra.zip"><img src="docs/images/download-mac.png" width="300" alt="Download Quadra for Mac"></a>
   &nbsp;
+  <a href="https://apps.apple.com/app/id6836876160"><img src="docs/images/download-app-store.png" width="300" alt="Get Quadra on the Mac App Store"></a>
+  &nbsp;
   <a href="https://github.com/vulpini-br/quadra/releases/download/windows-v1.3.0/Quadra-x64.exe"><img src="docs/images/download-windows.png" width="300" alt="Download Quadra for Windows"></a>
   <br>
   <sub>Windows on a PC with an ARM processor (Snapdragon, Surface Pro X)? <a href="https://github.com/vulpini-br/quadra/releases/download/windows-v1.3.0/Quadra-arm64.exe">Download the Windows ARM version</a>.</sub>
