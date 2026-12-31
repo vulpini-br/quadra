@@ -20,6 +20,10 @@
 </p>
 
 <p align="center">
+  <a href="https://appdropping.com/drops/quadra"><img src="docs/images/appdropping-badge.svg" width="180" alt="Featured on AppDropping"></a>
+</p>
+
+<p align="center">
   <img src="docs/images/panel-dark.png" width="430" alt="The Quadra grid over other windows">
 </p>
 

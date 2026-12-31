@@ -19,6 +19,10 @@
   <sub>Windows num PC com processador ARM (Snapdragon, Surface Pro X)? <a href="https://github.com/vulpini-br/quadra/releases/download/windows-v1.3.0/Quadra-arm64.exe">Baixe a versão ARM para Windows</a>.</sub>
 </p>
 
+<p align="center">
+  <a href="https://appdropping.com/drops/quadra"><img src="docs/images/appdropping-badge.svg" width="180" alt="Destaque no AppDropping"></a>
+</p>
+
 O Quadra é um app de barra de menus que organiza as suas janelas numa grade. Aperte um
 atalho ou clique no ícone, arraste na grade, e a janela vai para aquela área da tela.
 
